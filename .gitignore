@@ -1,0 +1,53 @@
+# ============================================================
+#  FarmAccount — .gitignore
+# ============================================================
+
+# ------ Python ------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ------ Virtual Environment ------
+venv/
+.venv/
+env/
+.env/
+
+# ------ Sensitive / Runtime Data ------
+# Account lists — never commit credentials!
+accounts.txt
+Live.txt
+Dead.txt
+Dead*.txt
+last_index.txt
+*.bak
+bak
+
+# ------ Chrome Profiles ------
+# Contains cookies, sessions, and fingerprint data
+chrome_profile/
+
+# ------ Archives ------
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ------ IDE / OS ------
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ------ Logs ------
+*.log
+logs/
